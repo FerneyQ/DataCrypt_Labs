@@ -1,0 +1,112 @@
+# Excluir backend y archivos sensibles para despliegue en GitHub Pages
+backend/
+Semilla/
+data/
+Material visual/
+requirements.txt
+requirements-railway.txt
+nixpacks.toml
+railway.toml
+Procfile
+package.json
+node_modules/
+.env
+.env.example
+# Excluir archivos temporales y de sistema
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+# DataCrypt_Labs - Archivos a ignorar en Git
+
+# Archivos de desarrollo
+/tests/
+/docs/development/
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuraciones locales y SECRETOS
+.env
+.env.local
+.env.production
+config/local.js
+secrets.json
+credentials.json
+
+# Cache y temporales
+node_modules/
+.cache/
+dist/
+build/
+
+# Archivos de editor
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups
+*.bak
+*.tmp
+
+# Archivos específicos de desarrollo
+IMPLEMENTATION_SUCCESS.js
+
+# ARCHIVOS DE LOG Y DOCUMENTACIÓN TEMPORAL
+*_COMPLETADA.md
+*_EXITOSO*.md
+*_DEPLOYMENT.md
+*_READY*.md
+*SISTEMA_*.md
+*SMOKE_*.md
+*CHECKLIST*.md
+*DIAGNOSTICO*.md
+
+# Python Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+backend/venv/
+backend/env/
+backend/ENV/
+backend/.venv/
+backend/.env/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+backend/datacrypt.db
+
+# Mantener archivos importantes para producción
+!index.html
+!assets/
+!Material visual/
+!sitemap.xml
+!robots.txt
+!README.md
